@@ -1,6 +1,15 @@
 # What's new in LGA PipeSync
 
-## v1.04 (2026-12-02)
+## v1.05 (2026-12-10)
+
+- **New:** Gantt readers: en el tab GANTT, los días de licencia (Time off) que se cargan en Edit user se marcan en azul en la fila de esa persona y dejan de contar como días hábiles suyos: la duración de sus tasks y las fechas que arma el Gantt al mover o estirar una barra los saltean, igual que los feriados. Una licencia nueva aparece sola, sin tocar Refresh. (Studio only)
+- **New:** Production readers: en PROD hay una columna nueva, Coord Notes, para las notas de coordinación de cada task: se prende desde el botón de columnas y la pueden escribir con doble click Coordinators, Producers y Editors, también en varias filas a la vez. (Studio only)
+- **Improved:** Project managers: en Edit user, la lista de Flow Groups muestra cuatro grupos en vez de dos, así que casi nunca hace falta scrollear. (Studio only)
+- **Improved:** Project managers: en Edit user, la lista de Flow Groups muestra cuatro grupos en vez de dos, así que casi nunca hace falta scrollear. (Client only)
+- **Improved:** Slate users: en Slate MXF, debajo de la lista tenés Select All, Clear Selection, Invert Selection y un botón por tipo de archivo (por ejemplo MOV, para las versiones sin MXF en Flow), como en Media Tools; con Clear Selected sacás de la lista las filas tildadas para dejarla más corta, sin borrar nada. (Studio, Windows only)
+- **Fixed:** Reviewers: en las tasks de DMP, el botón de descarga junto a Publish ya baja la última versión aunque se haya publicado como un archivo suelto, en vez de avisar que no es una carpeta en Wasabi; Shift+Click también lista esos archivos. (Studio only)
+
+## v1.04
 
 - **New:** Admins and cost analysts: en PLAYLIST podés crear playlists con New playlist y editarlas con Edit playlist, igual que en Studio. (Client only)
 - **New:** Shots users: en SHOTS y REVIEW, Sort by publish date ordena los shots por la fecha en que se subió su último publish, con el más reciente primero. (Studio only)
