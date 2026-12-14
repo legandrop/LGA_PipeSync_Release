@@ -1,5 +1,14 @@
 # What's new in LGA PipeSync
 
+## v1.06 (2026-12-14)
+
+- **New:** en el INBOX, cada to-do tiene un pin arriba a la derecha: al prenderlo queda amarillo y el pendiente sube primero de la lista, por encima de los demás, hasta que lo apagues o lo tildes.
+- **New:** Playlist users: en el detalle de una playlist, el estado de la task debajo de cada video se puede cambiar con un click, si tu rol lo permite, y el icono de al lado abre las notas de Flow de todas las versiones subidas de esa task, desde donde también se puede comentar. (Studio only)
+- **New:** Playlist users: en el detalle de una playlist, el estado de la task debajo de cada video se puede cambiar con un click, si tu rol lo permite, y el icono de al lado abre las notas de Flow de todas las versiones subidas de esa task, desde donde también se puede comentar. (Client only)
+- **Improved:** Wasabi cleanup users: en Wasabi Version Cleanup del tab TOOLS, las versiones de review que forman parte de una playlist o cuyas tasks están en Review Dir o Approved quedan marcadas como protegidas para que una limpieza no las borre. (Studio only)
+- **Improved:** Production readers: en el tab PROD, cuando cambiás algo con varias filas seleccionadas (estado, fechas, assignees, keyshot, notas…), la app te pregunta antes cuántas filas vas a cambiar, en vez de aplicarlo directo. (Studio only)
+- **Improved:** Production readers: en el tab PROD, cuando cambiás algo con varias filas seleccionadas (estado, fechas, assignees, keyshot, notas…), la app te pregunta antes cuántas filas vas a cambiar, en vez de aplicarlo directo. (Client only)
+
 ## v1.05 (2026-12-10)
 
 - **New:** Gantt readers: en el tab GANTT, los días de licencia (Time off) que se cargan en Edit user se marcan en azul en la fila de esa persona y dejan de contar como días hábiles suyos: la duración de sus tasks y las fechas que arma el Gantt al mover o estirar una barra los saltean, igual que los feriados. Una licencia nueva aparece sola, sin tocar Refresh. (Studio only)
