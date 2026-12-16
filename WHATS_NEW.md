@@ -1,6 +1,19 @@
 # What's new in LGA PipeSync
 
-## v1.06 (2026-12-14)
+## v1.07 (2026-12-16)
+
+- **New:** Coordinators and producers: en el tab PROD, al pasar el mouse sobre la miniatura de una tarea con versión (columna Thumbnail) aparece un botón de Play para reproducir en Shot Player todas las versiones de esa tarea por streaming, arrancando en la versión de la fila (y si Shot Player ya está abierto, cambia al instante en la misma ventana); también está en el menú de clic derecho como Play versions in Shot Player, mientras Shift+Click sobre la miniatura sigue redescargándola. (Studio only)
+- **New:** Production readers: en el tab PROD, el menú de clic derecho suma Show "<task>" review in Explorer (Finder en Mac) para ir directo a la carpeta de review de esa tarea; además, parado en una fila, Shift+E abre la carpeta del shot y Ctrl+Shift+E la carpeta de review de la tarea. (Studio only)
+- **New:** Production readers: en el tab PROD, el menú de clic derecho suma Show "<task>" review in Explorer (Finder en Mac) para ir directo a la carpeta de review de esa tarea; además, parado en una fila, Shift+E abre la carpeta del shot y Ctrl+Shift+E la carpeta de review de la tarea. (Client only)
+- **Improved:** Production readers: en el tab PROD, los filtros de Assignees, Projects, Sequences y Task Name muestran un separador con la cantidad de tasks tanto en el botón cerrado como en cada opción de la lista. (Studio only)
+- **Improved:** Production readers: en el tab PROD, los filtros de Assignees, Projects, Sequences y Task Name muestran un separador con la cantidad de tasks tanto en el botón cerrado como en cada opción de la lista. (Client only)
+- **Improved:** si Save en Settings no logra guardar tu cuenta, ahora te avisa en vez de decir que guardó; y si apretás Sync sin haber cargado tu cuenta de Flow, te dice que falta en vez de mostrar un error.
+- **Fixed:** en PROD, SHOTS y REVIEW, el desplegable de estados ya no se recorta por debajo de la pantalla cuando abrís una fila cerca del borde inferior.
+- **Fixed:** después de cargar tu cuenta de Flow en Settings, el sync ya no falla con «Flow sync failed» hasta que cerrabas y abrías la app.
+- **Fixed:** Tools users: si otro usuario de Windows ya había instalado una app de LGA (como Mighty Tools) en esta compu y abrís PipeSync desde un usuario nuevo, Tools ya detecta bien la versión instalada en vez de mostrar versión desconocida. (Studio, Windows only)
+- **Fixed:** Tools users: si otro usuario de Windows ya había instalado una app de LGA (como Mighty Tools) en esta compu y abrís PipeSync desde un usuario nuevo, Tools ya detecta bien la versión instalada en vez de mostrar versión desconocida. (Client, Windows only)
+
+## v1.06
 
 - **New:** en el INBOX, cada to-do tiene un pin arriba a la derecha: al prenderlo queda amarillo y el pendiente sube primero de la lista, por encima de los demás, hasta que lo apagues o lo tildes.
 - **New:** Playlist users: en el detalle de una playlist, el estado de la task debajo de cada video se puede cambiar con un click, si tu rol lo permite, y el icono de al lado abre las notas de Flow de todas las versiones subidas de esa task, desde donde también se puede comentar. (Studio only)
@@ -9,7 +22,7 @@
 - **Improved:** Production readers: en el tab PROD, cuando cambiás algo con varias filas seleccionadas (estado, fechas, assignees, keyshot, notas…), la app te pregunta antes cuántas filas vas a cambiar, en vez de aplicarlo directo. (Studio only)
 - **Improved:** Production readers: en el tab PROD, cuando cambiás algo con varias filas seleccionadas (estado, fechas, assignees, keyshot, notas…), la app te pregunta antes cuántas filas vas a cambiar, en vez de aplicarlo directo. (Client only)
 
-## v1.05 (2026-12-10)
+## v1.05
 
 - **New:** Gantt readers: en el tab GANTT, los días de licencia (Time off) que se cargan en Edit user se marcan en azul en la fila de esa persona y dejan de contar como días hábiles suyos: la duración de sus tasks y las fechas que arma el Gantt al mover o estirar una barra los saltean, igual que los feriados. Una licencia nueva aparece sola, sin tocar Refresh. (Studio only)
 - **New:** Production readers: en PROD hay una columna nueva, Coord Notes, para las notas de coordinación de cada task: se prende desde el botón de columnas y la pueden escribir con doble click Coordinators, Producers y Editors, también en varias filas a la vez. (Studio only)
