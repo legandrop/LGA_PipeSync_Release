@@ -1,5 +1,19 @@
 # What's new in LGA PipeSync
 
+## v1.08 (2026-12-22)
+
+- **New:** Playlist users: en el detalle de PLAYLIST, al pasar el mouse sobre la miniatura de cualquier versión aparece un botón de Play que la abre en LGA Shot Player sin descargarla; desde ahí podés pasar a las otras versiones de la misma tarea. También está en el clic derecho, como Play in Shot Player. (Client only)
+- **New:** Slate users: Slate MXF ahora se llama Slate MXF / MOV y también agrega el slate a los MOV en ProRes 422 (Proxy, LT, 422 y HQ), tanto de la lista como soltados en la ventana: el plano queda idéntico, con su audio y su timecode en sincro. (Studio, Windows only)
+- **New:** Coordinators, producers and admins: en el detalle de PLAYLIST, al pasar el mouse sobre la miniatura de cualquier video (incluidos los que no tienen shot ni task) aparece un botón de Play centrado para reproducirlo en LGA Shot Player por streaming con un clic en el centro (`Play in Shot Player` también en el clic derecho); clic fuera del botón sigue seleccionando la versión y Shift+Click sigue redescargando la miniatura. (Studio only)
+- **New:** Producers and admins: en el INBOX, al pasar el mouse sobre la miniatura de un cambio de estado con versión aparece un botón de Play para reproducir en LGA Shot Player las versiones de esa tarea, arrancando en la versión mostrada. (Studio only)
+- **New:** Coordinators and producers: en el tab PROD podés crear un shot nuevo desde el botón `+` de la barra superior o desde el clic derecho (`New shot in <Project>...`): elegís proyecto, secuencia (confirmando si es nueva), código, descripción, estado, prioridad, tasks de Studio con sus estimados y responsables, y una miniatura desde imagen o eligiendo un cuadro exacto en LGA Shot Player; además crea automáticamente `_input/` y las carpetas de cada task tanto en disco local como en Wasabi. (Studio only)
+- **Improved:** Playlist users: en el detalle de PLAYLIST, los comentarios ya no van dirigidos a una persona: la caja está debajo del último comentario y Reply la abre justo debajo del comentario que respondés. (Studio only)
+- **Improved:** Playlist users: en el detalle de PLAYLIST, los comentarios ya no van dirigidos a una persona: la caja está debajo del último comentario y Reply la abre justo debajo del comentario que respondés. (Client only)
+- **Improved:** Project managers: el audit de Vendor Isolation del tab Projects ahora avisa qué versiones no puede ver un vendor porque su Artist no es de ese vendor, el caso en que le llegan los mails de las notas pero no puede abrirlas. (Client only)
+- **Fixed:** Playlist users: en PLAYLIST, con Last 10 o Last 20, las playlists nuevas aparecen aunque nadie las haya comentado todavía. (Studio only)
+- **Fixed:** Playlist users: en PLAYLIST, con Last 10 o Last 20, las playlists nuevas aparecen aunque nadie las haya comentado todavía. (Client only)
+- **Fixed:** en el INBOX, los textos de las tarjetas, los botones y el editor de pendientes ahora se muestran al tamaño correcto en lugar de verse más chicos. (macOS only)
+
 ## v1.07 (2026-12-16)
 
 - **New:** Coordinators and producers: en el tab PROD, al pasar el mouse sobre la miniatura de una tarea con versión (columna Thumbnail) aparece un botón de Play para reproducir en Shot Player todas las versiones de esa tarea por streaming, arrancando en la versión de la fila (y si Shot Player ya está abierto, cambia al instante en la misma ventana); también está en el menú de clic derecho como Play versions in Shot Player, mientras Shift+Click sobre la miniatura sigue redescargándola. (Studio only)
