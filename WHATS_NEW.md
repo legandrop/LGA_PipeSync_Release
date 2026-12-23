@@ -1,5 +1,17 @@
 # What's new in LGA PipeSync
 
+## v1.09 (2026-12-23)
+
+- **Fixed:** si había actualizaciones de otras apps LGA, PipeSync podía quedar en Loading... con el logo tapando el aviso y sin terminar de abrir. Ahora abre completa y el aviso sale después, sobre la ventana.
+- **Fixed:** Shots users: al subir una carpeta con otras adentro, los archivos grandes podían quedarse unos 30 segundos esperando; ahora suben de corrido. (Studio only)
+- **Fixed:** Shots users: al subir una carpeta con otras adentro, los archivos grandes podían quedarse unos 30 segundos esperando; ahora suben de corrido. (Client only)
+- **Fixed:** Shots users: si cancelabas una subida justo cuando un archivo estaba por reintentarse, ese archivo se subía igual; ahora al cancelar se corta en el momento. (Studio only)
+- **Fixed:** Shots users: si cancelabas una subida justo cuando un archivo estaba por reintentarse, ese archivo se subía igual; ahora al cancelar se corta en el momento. (Client only)
+- **Fixed:** Shots users: en QUEUE, con la limpieza automática prendida, un archivo que fallaba justo al terminar desaparecía de la lista; ahora queda como FAILED, con su Retry. (Studio only)
+- **Fixed:** Shots users: en QUEUE, con la limpieza automática prendida, un archivo que fallaba justo al terminar desaparecía de la lista; ahora queda como FAILED, con su Retry. (Client only)
+- **Fixed:** Shots users: si un archivo de una subida quedaba trabado esperando la red, los que ya habían terminado seguían figurando sin terminar en QUEUE; ahora aparecen terminados enseguida. (Studio only)
+- **Fixed:** Shots users: si un archivo de una subida quedaba trabado esperando la red, los que ya habían terminado seguían figurando sin terminar en QUEUE; ahora aparecen terminados enseguida. (Client only)
+
 ## v1.08 (2026-12-22)
 
 - **New:** Playlist users: en el detalle de PLAYLIST, al pasar el mouse sobre la miniatura de cualquier versión aparece un botón de Play que la abre en LGA Shot Player sin descargarla; desde ahí podés pasar a las otras versiones de la misma tarea. También está en el clic derecho, como Play in Shot Player. (Client only)
